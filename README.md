@@ -1,2 +1,2 @@
-# cold_email_tool
+# Cold email tool
 Creating a Cold email 
