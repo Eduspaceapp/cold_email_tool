@@ -1,0 +1,158 @@
+{
+  "token": "178d741479e2428bca31bd31b5ddcbc0f865c3b1c2d7ec739fe464ca0792c96f",
+  "uid": 21,
+  "rid": 21,
+ "structured_profile": {
+      "candidate_profile": {
+        "full_name": "Akanksha Jain",
+        "professional_summary": "Akanksha Jain is a Senior Technical Program Manager and IT Leader with over 15 years of experience in data strategy, governance, and large-scale data pipeline development. She has led cross-functional programs from inception to delivery, managing stakeholder requirements and communicating effectively with executive leadership and engineering teams. Her expertise spans data quality management, resilience, modeling, compliance, and predictive analytics enablement. Akanksha has a proven record of driving data standardization and embedding security and risk management into enterprise-scale data programs. She currently leads AI-driven data infrastructure and governance initiatives at Mutual of Omaha, overseeing multiple concurrent projects and engineering teams.",
+        "core_skills": [
+          "Data Strategy",
+          "Data Governance",
+          "Data Quality Management",
+          "ETL",
+          "ELT",
+          "Informatica PowerCenter",
+          "IICS",
+          "Snowflake",
+          "Databricks",
+          "SQL Server",
+          "Teradata",
+          "DB2",
+          "Amazon SageMaker",
+          "Snowflake Cortex",
+          "GitHub Copilot",
+          "ServiceNow",
+          "Faros AI",
+          "Microsoft Copilot",
+          "Power BI",
+          "AWS",
+          "Azure",
+          "CI/CD",
+          "Agile",
+          "SAFe",
+          "DevOps",
+          "Jira",
+          "Confluence"
+        ]
+      },
+      "career_progression": [
+        {
+          "role_title": "Senior Program Manager - Data Platform and Engineering Leader",
+          "organization": "Mutual of Omaha",
+          "duration": "November 2024 - Present",
+          "impact_metrics": [
+            {
+              "description": "Develop and implement enterprise data strategy and governance frameworks across compliance-critical data domains",
+              "quantified_result": ""
+            },
+            {
+              "description": "Deliver 8-10 major platform releases annually with improved delivery velocity",
+              "quantified_result": "20% improvement in delivery velocity"
+            },
+            {
+              "description": "Implement ITIL-aligned incident, problem, and change management processes using ServiceNow",
+              "quantified_result": "30-40% reduction in platform incidents; 30% improvement in MTTR"
+            },
+            {
+              "description": "Achieve cost optimization through vendor management and budgeting",
+              "quantified_result": "10-20% cost savings"
+            },
+            {
+              "description": "Lead AI and automation program using Amazon SageMaker, GitHub Copilot, and Snowflake Cortex",
+              "quantified_result": "25-40% reduction in manual effort; 20-30% improvement in developer productivity"
+            },
+            {
+              "description": "Leverage Faros AI and Microsoft Copilot to synthesize complex engineering and operational data into actionable insights",
+              "quantified_result": "30-50% faster executive reporting"
+            }
+          ]
+        },
+        {
+          "role_title": "Technical Solution Lead",
+          "organization": "Mutual of Omaha",
+          "duration": "August 2021 - October 2024",
+          "impact_metrics": [
+            {
+              "description": "Led enterprise data integration programs across SQL Server, DB2, Teradata, and Salesforce",
+              "quantified_result": ""
+            },
+            {
+              "description": "Designed SQL-based transformation pipelines and data modeling frameworks achieving high data accuracy",
+              "quantified_result": "99.5%+ data accuracy"
+            },
+            {
+              "description": "Redesigned batch ETL architecture to improve system throughput",
+              "quantified_result": "80% improvement; processing time reduced from 24+ hours to 4 hours"
+            },
+            {
+              "description": "Reduced operational workload through automation and process standardization",
+              "quantified_result": "50% reduction within one year"
+            },
+            {
+              "description": "Implemented Agiloft CLM for Underwriting division to streamline document generation",
+              "quantified_result": "Document generation time reduced from 3-5 days to under 4 hours"
+            }
+          ]
+        },
+        {
+          "role_title": "Senior ETL Developer",
+          "organization": "Mutual of Omaha",
+          "duration": "September 2017 - July 2021",
+          "impact_metrics": [
+            {
+              "description": "Designed and developed large-scale data pipelines using Informatica PowerCenter and IICS",
+              "quantified_result": "10M-100M+ records per day; 99.9% SLA adherence; 99.5%+ data accuracy"
+            },
+            {
+              "description": "Improved ETL pipeline performance through SQL query optimization and data modeling",
+              "quantified_result": "40-60% performance improvement"
+            },
+            {
+              "description": "Implemented data validation and governance processes with proactive monitoring and alerting",
+              "quantified_result": "30-40% reduction in MTTR"
+            },
+            {
+              "description": "Built JavaScript-based dashboards automating operational reporting and anomaly detection",
+              "quantified_result": ""
+            }
+          ]
+        },
+        {
+          "role_title": "Database / ETL Developer",
+          "organization": "Apex Technology Group",
+          "duration": "May 2008 - August 2017",
+          "impact_metrics": [
+            {
+              "description": "Designed and maintained large-scale ETL workflows using Informatica and SQL across Oracle, SQL Server, and DB2",
+              "quantified_result": ""
+            },
+            {
+              "description": "Optimized SQL queries, data models, and ETL processes to meet SLA requirements",
+              "quantified_result": ""
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's Degree in Retail Marketing",
+          "institution": "Nottingham Trent University",
+          "year": ""
+        }
+      ],
+      "projects": [],
+      "certifications": [
+        "FLMI Level 1, LOMA, September 2025",
+        "Group Exercise Leadership Certification, AIM Institute, October 2023"
+      ],
+      "career_narrative_summary": "Akanksha Jain began her career as a Database and ETL Developer at Apex Technology Group, where she built and optimized large-scale data workflows across multiple database platforms. She advanced to Senior ETL Developer at Mutual of Omaha, designing high-volume data pipelines and improving performance and reliability through governance and monitoring frameworks. Her technical expertise and leadership led to her promotion to Technical Solution Lead, where she drove enterprise data integration and standardization initiatives, achieving significant improvements in throughput and operational efficiency. Akanksha later transitioned into a Senior Program Manager role, overseeing data platform engineering and governance programs that integrate compliance, risk, and AI-driven analytics. Throughout her career, she has consistently delivered measurable improvements in data quality, resilience, and cost efficiency while fostering collaboration across engineering, compliance, and business teams. Her trajectory reflects a steady progression from hands-on technical development to strategic program leadership, with a focus on data governance, automation, and AI enablement at enterprise scale."
+    },
+  "target_name": "Vishal Raj",
+  "company_name": "Capgemini",
+  "role_title": "Lead Data Technical Program Manager",
+  "recipient_context": "I want to reach out regarding the Lead Data Technical Program Manager role at Capgemini. Since I am already leading enterprise-scale data platform and governance initiatives in a similar capacity, the role feels closely aligned with the type of work I have been doing over the past several years.",
+ "email_purpose": "job application",
+  "tone": "technical"
+}
+ 

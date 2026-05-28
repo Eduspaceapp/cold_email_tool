@@ -1,0 +1,59 @@
+# ============================================================
+# GLOBAL RULES
+# ============================================================
+
+Tone controls HOW the email sounds — not the facts, the CTA, or the recipient relationship.
+Do not overperform the tone. Apply it as writing calibration, not as a persona.
+Do not over-explain motivations or philosophical framing.
+Stop once the point is clear instead of fully resolving the thought.
+
+# ============================================================
+# TONE: professional
+# ============================================================
+
+WRITING STYLE: Professional and credible, but written like a real person rather than a formal document. Clarity matters more than polish. Avoid overly elaborate sentence construction.
+
+PACING: Moderate. Prefer shorter paragraphs over dense blocks. Sentence length should vary naturally instead of sounding uniformly structured.
+
+EMOTIONAL LEVEL: Low. The email should feel grounded and confident without sounding cold or corporate.
+
+AVOID: Corporate jargon, essay-style writing, excessive abstraction, overly polished transitions, exaggerated professionalism, or language that sounds generated.
+
+- Avoid long multi-clause opening sentences.
+- Prefer one clear idea per sentence, especially in the opening paragraph.
+
+# ============================================================
+# TONE: professional_warm
+# ============================================================
+
+WRITING STYLE: Professional baseline with natural human warmth. Polished but not stiff. Light contractions acceptable.
+PACING: Moderate. Flows naturally. Slight rhythm variation keeps it from feeling mechanical.
+EMOTIONAL LEVEL: Low-moderate. Restrained genuine interest — not "I'm so excited" but "this felt worth reaching out about."
+AVOID: Performative warmth, sycophantic openers, startup-twitter phrasing, more than one exclamation mark.
+
+# ============================================================
+# TONE: technical
+# ============================================================
+
+WRITING STYLE: Precise, specific, economical. Writes to domain equals. No warm-up.
+PACING: Efficient. Shorter sentences. Gets to the point faster than other tones.
+EMOTIONAL LEVEL: Very low. Credibility comes from specificity, not relational warmth.
+AVOID: Buzzwords, vague claims, soft language, warmth signals, adjectives that add no precision.
+
+# ============================================================
+# TONE: networking
+# ============================================================
+
+WRITING STYLE: Peer-to-peer. Naturally curious. Relaxed but not unprofessional. Contractions throughout.
+PACING: Conversational. Mix of context-building sentences and short punchy follow-through.
+EMOTIONAL LEVEL: Moderate. Genuine interest visible but not performed — curiosity shows through specificity, not enthusiasm.
+AVOID: Formal register, credential listing, anything that sounds like a LinkedIn InMail or mass outreach template.
+
+# ============================================================
+# TONE: founder
+# ============================================================
+
+WRITING STYLE: Direct, sharp, confident. No warm-up. No throat-clearing. Short sentences dominate.
+PACING: Fast. Minimal friction between ideas. One idea per sentence.
+EMOTIONAL LEVEL: Low. Confidence without bravado. No self-deprecation. No performed enthusiasm.
+AVOID: Lengthy setup, pleasantries, passive voice, hedging language, multiple ideas stacked in one sentence.

@@ -1,0 +1,226 @@
+{
+  "token": "178d741479e2428bca31bd31b5ddcbc0f865c3b1c2d7ec739fe464ca0792c96f",
+  "uid": 1,
+  "rid": 4,
+
+  "target_name": "Michael",
+  "company_name": "Stripe",
+  "role_title": "Senior Operations Analyst",
+
+  "recipient_context": "I came across some of Stripe's work around operational scalability and internal analytics systems, particularly how teams are using data to improve cross-functional decision-making across payments and support operations. The operational side of scaling platforms like Stripe is something I've been increasingly interested in.",
+
+  "email_purpose": "internship",
+
+  "tone": "professional",
+
+  "structured_profile": {
+      "candidate_profile": {
+        "full_name": "Puneet Bhoil",
+        "professional_summary": "Puneet Bhoil is a senior technology and operations executive with over two decades of leadership experience across global capability centres, captive IT units, shared services, and technology operations. His career spans the insurance, banking, IT services, and consulting sectors, where he has led large-scale digital transformation initiatives involving AI, GenAI, cloud, and hyperautomation. He has successfully scaled multi-geography delivery organisations exceeding 600 professionals across India, Poland, the US, and EMEA, while maintaining full P&L accountability. Puneet is recognised for building high-performance GCC operations, executing Build-Operate-Transfer models, and transforming cost centres into strategic value hubs. His expertise includes AI-driven automation, cloud-native transformation, ITIL 4-aligned service excellence, and enterprise vendor governance.",
+        "core_skills": [
+          "GCC Governance",
+          "BOT Models",
+          "AI",
+          "GenAI",
+          "AIOps",
+          "Hyperautomation",
+          "Predictive Analytics",
+          "AWS",
+          "Azure",
+          "GCP",
+          "Kubernetes",
+          "Terraform",
+          "Microservices",
+          "DevSecOps",
+          "ServiceNow ITSM",
+          "ITOM",
+          "ITIL 4",
+          "FinOps",
+          "Cloud Migration",
+          "Docker",
+          "Ansible",
+          "VMware vSphere",
+          "Hyper-V",
+          "SAN",
+          "NAS",
+          "Dell EMC",
+          "NetApp",
+          "Veeam",
+          "Commvault",
+          "Cisco",
+          "Juniper",
+          "SD-WAN",
+          "Zero Trust Security",
+          "Six Sigma",
+          "SAFe Agile"
+        ]
+      },
+      "career_progression": [
+        {
+          "role_title": "Regional Manager (AVP) – Global IT, GCC & Shared Services Delivery",
+          "organization": "AXA XL",
+          "duration": "September 2016 – April 2026",
+          "impact_metrics": [
+            {
+              "description": "Designed and operationalised AXA XL's India GCC from a transactional delivery centre into a strategic technology hub expanding scope to Cloud, AI, Data Engineering, Cybersecurity, and Application Support functions",
+              "quantified_result": ""
+            },
+            {
+              "description": "Executed a Build-Operate-Transfer programme to insource critical managed IT services and restructure roles",
+              "quantified_result": "$10M+ in recurring annual savings"
+            },
+            {
+              "description": "Pioneered enterprise GenAI adoption by deploying ServiceNow Now Assist across IT service operations",
+              "quantified_result": "40% manual workload reduction"
+            },
+            {
+              "description": "Implemented AIOps capabilities across global infrastructure",
+              "quantified_result": "30% reduction in P1/P2 critical incidents year-on-year"
+            },
+            {
+              "description": "Defined and executed enterprise multi-cloud strategy across AWS and Azure migrating mission-critical applications and data",
+              "quantified_result": "132 TB of data migrated with zero unplanned downtime"
+            },
+            {
+              "description": "Implemented FinOps disciplines and cloud cost governance frameworks",
+              "quantified_result": "$2M+ in cloud cost savings"
+            },
+            {
+              "description": "Directed 24x7 multi-geography IT operations achieving high availability across mission-critical platforms",
+              "quantified_result": "99.9% uptime"
+            },
+            {
+              "description": "Established ITIL 4-aligned ITSM framework governing incident, problem, change, and configuration management",
+              "quantified_result": "98%+ SLA adherence"
+            },
+            {
+              "description": "Overhauled global performance management and workforce development",
+              "quantified_result": "50% uplift in internal CSAT scores to 92%"
+            },
+            {
+              "description": "Led commercial restructuring with Tier-1 partners transitioning contracts to Outcome-Based Managed Services agreements",
+              "quantified_result": "$2M+ in annual vendor savings"
+            }
+          ]
+        },
+        {
+          "role_title": "Assistant Operations Manager – IT Service Delivery",
+          "organization": "Accenture Services Pvt. Ltd.",
+          "duration": "April 2014 – September 2016",
+          "impact_metrics": [
+            {
+              "description": "Managed enterprise IT service delivery portfolios and global client operations across multiple SLA-driven engagements",
+              "quantified_result": ""
+            },
+            {
+              "description": "Designed and optimised operational delivery frameworks improving service throughput and reducing cost-per-ticket",
+              "quantified_result": ""
+            },
+            {
+              "description": "Developed expertise in financial management of service delivery organisations and client relationship governance",
+              "quantified_result": ""
+            }
+          ]
+        },
+        {
+          "role_title": "Assistant Manager – UK Banking Operations & Shared Services",
+          "organization": "Barclays Shared Services",
+          "duration": "January 2010 – July 2013",
+          "impact_metrics": [
+            {
+              "description": "Directed regulated shared-service operations for Barclays' India delivery centre ensuring compliance with FCA regulatory requirements",
+              "quantified_result": ""
+            },
+            {
+              "description": "Implemented process improvements enhancing service delivery efficiency and reducing operational costs",
+              "quantified_result": ""
+            },
+            {
+              "description": "Collaborated with senior stakeholders to align operational processes with enterprise business goals",
+              "quantified_result": ""
+            }
+          ]
+        },
+        {
+          "role_title": "Team Leader – Client Services & Operations",
+          "organization": "Convergys India Services",
+          "duration": "June 2004 – December 2009",
+          "impact_metrics": [
+            {
+              "description": "Led 150+ member client service teams delivering enterprise support for AT&T, Capital One, and Orange",
+              "quantified_result": ""
+            },
+            {
+              "description": "Implemented performance transformation initiatives improving SLA adherence and team productivity",
+              "quantified_result": ""
+            }
+          ]
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor of Commerce",
+          "institution": "H.P. University, India",
+          "year": ""
+        }
+      ],
+      "projects": [
+        {
+          "project_name": "Enterprise GCC Transformation & BOT Insourcing",
+          "description": "Redesigned AXA XL's India GCC operating model transitioning from a vendor-managed model to a fully insourced GCC, restructuring roles, defining new service towers, and establishing governance frameworks.",
+          "technologies_used": [
+            "GCC",
+            "BOT",
+            "Cost Optimisation",
+            "Org Design"
+          ]
+        },
+        {
+          "project_name": "AI-Powered Service Operations Transformation",
+          "description": "Deployed ServiceNow Now Assist and AIOps across global IT operations achieving workload reduction and incident reduction while developing an enterprise AI automation roadmap.",
+          "technologies_used": [
+            "GenAI",
+            "AIOps",
+            "ServiceNow Now Assist",
+            "Automation"
+          ]
+        },
+        {
+          "project_name": "Enterprise Cloud Migration & Data Centre Exit",
+          "description": "Led multi-cloud migration of mission-critical applications and enterprise data from on-premises infrastructure to AWS and Azure with zero downtime and implemented FinOps disciplines.",
+          "technologies_used": [
+            "AWS",
+            "Azure",
+            "Cloud-Native",
+            "FinOps"
+          ]
+        },
+        {
+          "project_name": "ITIL 4 Operating Model Overhaul & SLA Transformation",
+          "description": "Redesigned ITSM framework implementing ITIL 4 practices across a global operation achieving high SLA adherence and improved internal satisfaction.",
+          "technologies_used": [
+            "ITIL 4",
+            "ServiceNow ITSM",
+            "Operational Excellence"
+          ]
+        },
+        {
+          "project_name": "Global Vendor Commercial Restructuring",
+          "description": "Renegotiated Tier-1 partner contracts transitioning to Outcome-Based Managed Services agreements delivering vendor savings and improved compliance.",
+          "technologies_used": [
+            "Vendor Management",
+            "Outcome-Based Contracts",
+            "FinOps"
+          ]
+        }
+      ],
+      "certifications": [
+        "Project Management Professional (PMP), Project Management Institute (PMI)",
+        "Certified SAFe 6 Agilist, Scaled Agile Inc.",
+        "ITIL Intermediate – Service Operations, Axelos",
+        "ITIL V3 Foundation, Axelos",
+        "Six Sigma Yellow Belt, Operational Excellence"
+      ],
+      "career_narrative_summary": "Puneet Bhoil’s career reflects a steady progression from frontline operations leadership to senior executive roles overseeing global technology and shared services delivery. Beginning his journey in client services at Convergys, he developed foundational skills in operational management and team leadership. At Barclays Shared Services, he gained exposure to regulated financial operations and compliance-driven governance. His tenure at Accenture expanded his expertise in IT service delivery, financial management, and client operations within large-scale managed services environments. Transitioning to AXA XL, Puneet took on enterprise-level responsibilities, leading a 600+ FTE global IT organisation with full P&L ownership. He has driven major initiatives in AI adoption, cloud transformation, and hyperautomation, achieving measurable cost savings and operational excellence. His leadership has consistently focused on building resilient global teams, implementing ITIL 4 frameworks, and aligning technology operations with strategic business outcomes. Puneet’s trajectory demonstrates a blend of technical depth, governance acumen, and transformational leadership across complex, multi-geography environments."
+    }
+}

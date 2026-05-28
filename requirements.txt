@@ -1,0 +1,11 @@
+pydantic
+anthropic
+openai
+dotenv
+requests
+bs4
+fastapi
+uvicorn
+psycopg2
+pdfplumber
+pymupdf
